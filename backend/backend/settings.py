@@ -95,7 +95,12 @@ WSGI_APPLICATION = 'backend.wsgi.application'
 }
 '''
 
-DATABASES = { "default": env.db() }
+DATABASES = {
+    "default": env.db(
+        "DATABASE_URL",
+        default=f"sqlite:///{BASE_DIR / 'db.sqlite3'}",
+    )
+}
 
 # Password validation
 # https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
@@ -150,8 +155,9 @@ CORS_ALLOW_CREDENTIALS = True
 MEDIA_ROOT = BASE_DIR / 'media'
 MEDIA_URL = '/media/'
 
-# Gemini API key for embeddings
-GEMINI_API_KEY = env("GEMINI_API_KEY")
+# Gemini/OpenAI keys are optional unless those providers are selected.
+GEMINI_API_KEY = env("GEMINI_API_KEY", default="")
+OPENAI_API_KEY = env("OPENAI_API_KEY", default="")
 
 # Model Provider Configuration
 # Options: 'gemini', 'ollama', 'openai'
@@ -161,8 +167,8 @@ EMBEDDING_PROVIDER = env("EMBEDDING_PROVIDER", default="ollama")
 # Ollama settings
 # Keep generation and embedding models configurable separately so retrieval
 # can use a dedicated embedding model without breaking the chat model.
-OLLAMA_MODEL = env("OLLAMA_MODEL", default="qwen2.5b")
-OLLAMA_EMBEDDING_MODEL = env("OLLAMA_EMBEDDING_MODEL", default=OLLAMA_MODEL)
+OLLAMA_MODEL = env("OLLAMA_MODEL", default="qwen2.5:7b")
+OLLAMA_EMBEDDING_MODEL = env("OLLAMA_EMBEDDING_MODEL", default="nomic-embed-text")
 
 # Retrieval settings
 # These defaults favor safer grounding for smaller local models such as Mistral 7B.

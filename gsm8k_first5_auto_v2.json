@@ -1,0 +1,76 @@
+{
+  "source_file": "/Users/shgd/sharathdoes/Major/test.jsonl",
+  "sample_count": 5,
+  "retrieval_mode": "auto",
+  "question_field": null,
+  "answer_field": null,
+  "matched": 5,
+  "accuracy_like": 1.0,
+  "results": [
+    {
+      "sample_number": 1,
+      "gold": "18",
+      "predicted": "18",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": false,
+      "retrieval_mode": "auto",
+      "elapsed_sec": 5.28,
+      "question": "Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?",
+      "reply_preview": "1. Given quantities:\n   - Ducks lay 16 eggs per day.\n   - Janet eats 3 eggs for breakfast.\n   - Janet uses 4 eggs to bake muffins.\n\n2. What is being asked:\n   - How much money does she make from selling the remaining eggs at $2 per egg?\n\n3. Calculate the number of eggs left after Janet's use:\n   \\[\n   \\text{Remaining eggs} = \\text{Total eggs} - (\\text{Eggs eaten for breakfast} + \\text{Eggs used for muffins})\n   \\]\n   \\[\n   \\text{Remaining eggs} = 16 - (3 + 4) = 16 - 7 = 9\n   \\]\n\n4. Calculate the",
+      "error": null
+    },
+    {
+      "sample_number": 2,
+      "gold": "3",
+      "predicted": "3",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": false,
+      "retrieval_mode": "auto",
+      "elapsed_sec": 3.67,
+      "question": "A robe takes 2 bolts of blue fiber and half that much white fiber.  How many bolts in total does it take?",
+      "reply_preview": "1. **Given Quantities:**\n   - Blue fiber: 2 bolts\n   - White fiber: Half the amount of blue fiber\n\n2. **What is being asked:**\n   - Total number of bolts required for the robe.\n\n3. **Formula or Relationship:**\n   \\[\n   \\text{Total bolts} = \\text{Blue bolts} + \\text{White bolts}\n   \\]\n\n4. **Calculations:**\n   - Blue fiber: 2 bolts\n   - White fiber: Half of blue fiber, which is \\( \\frac{1}{2} \\times 2 = 1 \\) bolt\n\n5. **Total Bolts Calculation:**\n   \\[\n   \\text{Total bolts} = 2 + 1 = 3 \\text{ bolts",
+      "error": null
+    },
+    {
+      "sample_number": 3,
+      "gold": "70000",
+      "predicted": "70000",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": false,
+      "retrieval_mode": "auto",
+      "elapsed_sec": 7.27,
+      "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?",
+      "reply_preview": "### Given Quantities:\n- Initial cost to buy the house: \\( \\$80,000 \\)\n- Cost of repairs: \\( \\$50,000 \\)\n- Increase in value due to repairs: 150%\n\n### What is being asked:\n- The profit Josh made after selling the house.\n\n### Step-by-Step Solution:\n\n1. **Calculate the total cost of the project:**\n   - Initial cost + Cost of repairs\n   \\[\n   \\$80,000 + \\$50,000 = \\$130,000\n   \\]\n\n2. **Determine the new value of the house after repairs:**\n   - The increase in value is 150% of the initial cost.\n   - ",
+      "error": null
+    },
+    {
+      "sample_number": 4,
+      "gold": "540",
+      "predicted": "540",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": false,
+      "retrieval_mode": "auto",
+      "elapsed_sec": 5.23,
+      "question": "James decides to run 3 sprints 3 times a week.  He runs 60 meters each sprint.  How many total meters does he run a week?",
+      "reply_preview": "1. Given quantities:\n   - Number of sprints per session: 3\n   - Number of sessions per week: 3\n   - Distance per sprint: 60 meters\n\n2. What is being asked:\n   - Total distance James runs in a week.\n\n3. Formula for total distance:\n   \\[\n   \\text{Total Distance} = (\\text{Number of sprints per session}) \\times (\\text{Distance per sprint}) \\times (\\text{Number of sessions per week})\n   \\]\n\n4. Calculation:\n   \\[\n   \\text{Total Distance} = 3 \\, \\text{sprints/session} \\times 60 \\, \\text{meters/sprint} ",
+      "error": null
+    },
+    {
+      "sample_number": 5,
+      "gold": "20",
+      "predicted": "20",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": false,
+      "retrieval_mode": "auto",
+      "elapsed_sec": 6.46,
+      "question": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, containing seeds, mealworms and vegetables to help keep them healthy.  She gives the chickens their feed in three separate meals. In the morning, she gives her flock of chickens 15 cups of feed.  In the afternoon, she gives her chickens another 25 cups of feed.  How many cups of feed does she need to give her chickens in the final meal of the day if the size of Wendi's flock is 20 chickens?",
+      "reply_preview": "**Given Quantities:**\n- Each chicken gets 3 cups of feed per day.\n- The morning feed is 15 cups.\n- The afternoon feed is 25 cups.\n- The number of chickens in Wendi\u2019s flock is 20.\n\n**What is being asked?**\nThe amount of feed needed for the final meal of the day.\n\n**Formula or Relationship:**\nTotal daily feed = (Number of chickens) \u00d7 (Feed per chicken)\nFeed for morning + Feed for afternoon + Feed for evening = Total daily feed\n\nFirst, calculate the total daily feed required:\n\\[ \\text{Total daily f",
+      "error": null
+    }
+  ]
+}

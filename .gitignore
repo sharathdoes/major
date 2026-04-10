@@ -44,7 +44,6 @@ media/documents/*
 # AI / Backend specific
 chroma_db/
 backend/chroma_db/
-backend/documents/
 .codex-logs/
 
 # Node

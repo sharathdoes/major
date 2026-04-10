@@ -1,8 +1,8 @@
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
-from django.contrib.auth.models import User
 
+from backend.dev_user import get_or_create_local_user
 from .models import Conversation, Message
 from .serializers import ConversationSerializer, MessageSerializer
 
@@ -14,7 +14,7 @@ class ConversationListAPIView(APIView):
 
     def get(self, request):
         # TEMP: auth will replace this later
-        user = User.objects.first()
+        user = get_or_create_local_user()
 
         conversations = Conversation.objects.filter(user=user).order_by("-updated_at")
         serializer = ConversationSerializer(conversations, many=True)
@@ -29,7 +29,7 @@ class ConversationMessagesAPIView(APIView):
 
     def get(self, request, conversation_id):
         # TEMP: auth will replace this later
-        user = User.objects.first()
+        user = get_or_create_local_user()
 
         try:
             conversation = Conversation.objects.get(id=conversation_id, user=user)

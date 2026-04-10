@@ -1,8 +1,8 @@
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
-from django.contrib.auth.models import User
 
+from backend.dev_user import get_or_create_local_user
 from documents.models import Document
 from retrieval.hybrid_retrieval import HybridRetrieval
 
@@ -28,7 +28,7 @@ class RAGDebugAPIView(APIView):
                 status=status.HTTP_400_BAD_REQUEST,
             )
 
-        user = User.objects.first()
+        user = get_or_create_local_user()
         user_has_docs = Document.objects.filter(user=user, processed=True).exists()
 
         if not user_has_docs:

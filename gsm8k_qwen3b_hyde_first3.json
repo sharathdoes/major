@@ -1,0 +1,50 @@
+{
+  "source_file": "/Users/shgd/sharathdoes/Major/test.jsonl",
+  "sample_count": 3,
+  "retrieval_mode": "hyde",
+  "question_field": null,
+  "answer_field": null,
+  "matched": 3,
+  "accuracy_like": 1.0,
+  "results": [
+    {
+      "sample_number": 1,
+      "gold": "18",
+      "predicted": "18",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": true,
+      "retrieval_mode": "hyde",
+      "elapsed_sec": 6.32,
+      "question": "Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?",
+      "reply_preview": "To solve this problem, we need to determine how many eggs Janet has left after using some of them and then calculate how much money she makes from selling the remaining eggs.\n\n### Step-by-Step Solution:\n\n1. **List the quantities and what is being asked:**\n   - Produced (total eggs per day) = 16\n   - Used for breakfast = 3 eggs\n   - Used for baking = 4 eggs\n   - Sold at farmers' market = Remaining eggs\n\n2. **Write the formula or relationship before calculating:**\n   - Total eggs produced per day ",
+      "error": null
+    },
+    {
+      "sample_number": 2,
+      "gold": "3",
+      "predicted": "3",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": true,
+      "retrieval_mode": "hyde",
+      "elapsed_sec": 3.25,
+      "question": "A robe takes 2 bolts of blue fiber and half that much white fiber.  How many bolts in total does it take?",
+      "reply_preview": "Given the problem statement, we can directly use the information provided without needing to refer to any documents as they match exactly with the given data.\n\nFrom the problem:\n- The robe takes 2 bolts of blue fabric.\n- It also takes half as much white fabric as blue fabric. Therefore, it takes \\( \\frac{1}{2} \\times 2 = 1 \\) bolt of white fabric.\n\nTo find the total number of bolts needed, we add the bolts of blue and white fabrics together:\n\\[ \\text{Total bolts} = \\text{bolts of blue} + \\text{b",
+      "error": null
+    },
+    {
+      "sample_number": 3,
+      "gold": "70000",
+      "predicted": "70000",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": true,
+      "retrieval_mode": "hyde",
+      "elapsed_sec": 5.5,
+      "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?",
+      "reply_preview": "### Problem Breakdown:\n- Josh buys a house for $80,000.\n- He spends an additional $50,000 on repairs.\n- The value of the house increases by 150% of its purchase price.\n\n### Given Quantities and What is Being Asked:\n- Purchase price = $80,000\n- Repair cost = $50,000\n- Increase in value = 150% of $80,000\n\n### Formula or Relationship:\n- New value = purchase price + increase\n- Profit = new value - (purchase price + repair cost)\n\n### Calculation Steps:\n\n#### Step 1: Calculate the Increase in Value\n\\[",
+      "error": null
+    }
+  ]
+}

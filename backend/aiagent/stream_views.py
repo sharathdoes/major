@@ -25,9 +25,9 @@ from django.http import StreamingHttpResponse
 from django.views import View
 from django.views.decorators.csrf import csrf_exempt
 from django.utils.decorators import method_decorator
-from django.contrib.auth.models import User
 from django.conf import settings
 
+from backend.dev_user import get_or_create_local_user
 from conversations.services import ConversationService, ConversationMemoryService
 from documents.models import Document, DocumentChunk
 from retrieval.embeddings import EmbeddingsService
@@ -308,13 +308,7 @@ class ChatStreamView(View):
                 status=400,
             )
 
-        user = User.objects.first()
-        if not user:
-            return StreamingHttpResponse(
-                iter([_sse({"type": "error", "message": "No user found"})]),
-                content_type="text/event-stream",
-                status=500,
-            )
+        user = get_or_create_local_user()
 
         response = StreamingHttpResponse(
             pipeline_event_stream(user_message, conv_id, user),

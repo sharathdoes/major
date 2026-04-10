@@ -1,0 +1,50 @@
+{
+  "source_file": "/Users/shgd/sharathdoes/Major/test.jsonl",
+  "sample_count": 3,
+  "retrieval_mode": "standard",
+  "question_field": null,
+  "answer_field": null,
+  "matched": 3,
+  "accuracy_like": 1.0,
+  "results": [
+    {
+      "sample_number": 1,
+      "gold": "18",
+      "predicted": "18",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": true,
+      "retrieval_mode": "standard",
+      "elapsed_sec": 5.06,
+      "question": "Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?",
+      "reply_preview": "1. Given quantities:\n   - Eggs produced per day = 16\n   - Eggs eaten for breakfast = 3\n   - Eggs used for baking = 4\n\n2. What is being asked:\n   - Amount of money made from selling the remaining eggs at $2 per egg.\n\n3. Formula or relationship:\n   - Remaining eggs = Produced - (Eaten + Used)\n   - Money made = Remaining eggs \u00d7 Price per egg\n\n4. Calculation steps:\n   - Calculate the number of eggs used: 3 (for breakfast) + 4 (for baking) = 7\n   - Calculate the remaining eggs: 16 (produced) - 7 (use",
+      "error": null
+    },
+    {
+      "sample_number": 2,
+      "gold": "3",
+      "predicted": "3",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": true,
+      "retrieval_mode": "standard",
+      "elapsed_sec": 2.95,
+      "question": "A robe takes 2 bolts of blue fiber and half that much white fiber.  How many bolts in total does it take?",
+      "reply_preview": "1. Given quantities:\n   - Blue fiber = 2 bolts\n   - White fiber = 1/2 x blue fiber\n\n2. Relationship to calculate the total:\n   - Total bolts = blue + white\n\n3. Calculations:\n   - White fiber = 1/2 x 2 = 1 bolt\n   - Total bolts = 2 (blue) + 1 (white) = 3 bolts\n\nANSWER: 3",
+      "error": null
+    },
+    {
+      "sample_number": 3,
+      "gold": "70000",
+      "predicted": "70000",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": true,
+      "retrieval_mode": "standard",
+      "elapsed_sec": 8.17,
+      "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?",
+      "reply_preview": "1. Given quantities:\n   - Purchase price = $80,000\n   - Repair cost = $50,000\n   - Value increase = 150% of the purchase price\n\n2. The formula to calculate the new value and profit is as follows:\n\n   \\[\n   \\text{Increase} = 150\\% \\times \\text{Purchase price}\n   \\]\n   \n   \\[\n   \\text{New value} = \\text{Purchase price} + \\text{Increase}\n   \\]\n\n   \\[\n   \\text{Profit} = \\text{New value} - (\\text{Purchase price} + \\text{Repair cost})\n   \\]\n\n3. Calculating the increase:\n   \n   \\[\n   \\text{Increase} = ",
+      "error": null
+    }
+  ]
+}

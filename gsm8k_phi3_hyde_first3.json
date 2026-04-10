@@ -1,0 +1,50 @@
+{
+  "source_file": "/Users/shgd/sharathdoes/Major/test.jsonl",
+  "sample_count": 3,
+  "retrieval_mode": "hyde",
+  "question_field": null,
+  "answer_field": null,
+  "matched": 3,
+  "accuracy_like": 1.0,
+  "results": [
+    {
+      "sample_number": 1,
+      "gold": "18",
+      "predicted": "18",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": true,
+      "retrieval_mode": "hyde",
+      "elapsed_sec": 13.09,
+      "question": "Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?",
+      "reply_preview": "Given quantities from USER question and what is being asked:\n- Produced = 16 eggs/day (from Janet\u2019s ducks)\n- Used for breakfast = 3 eggs/day\n- Used for baking muffins = 4 eggs/day\n- Price per egg sold at the market = $2/egg\n- Asked quantity: Daily earnings from selling remaining eggs.\n\nEquation Form (using Source 1 or Source 2 pattern):\n- Sold amount = Produced - Used for breakfast - Used for baking muffins\n\nReasoning and Calculations:\n- Eggs used daily = 3 + 4 = 7\n- Remaining eggs to sell each ",
+      "error": null
+    },
+    {
+      "sample_number": 2,
+      "gold": "3",
+      "predicted": "3",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": true,
+      "retrieval_mode": "hyde",
+      "elapsed_sec": 4.04,
+      "question": "A robe takes 2 bolts of blue fiber and half that much white fiber.  How many bolts in total does it take?",
+      "reply_preview": "Given quantities:\n- Blue = 2 bolts\n- White = Half as much as blue, which is (1/2) * 2 = 1 bolt\n\nEquation form based on the relationship given by Source 1 and USER question:\nTotal fabric needed for a robe = Blue + White\n                              = 2 bolts + 1 bolt\n\nArithmetic calculation:\n- Total fabric needed = 2 + 1\n                      = 3 bolts\n\nAnswer: ANSWER: [value] 3",
+      "error": null
+    },
+    {
+      "sample_number": 3,
+      "gold": "70000",
+      "predicted": "70000",
+      "matched": true,
+      "status_code": 200,
+      "rag_used": true,
+      "retrieval_mode": "hyde",
+      "elapsed_sec": 6.63,
+      "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?",
+      "reply_preview": "Given quantities from USER question:\n- Purchase price = $80,000\n- Repair cost = $50,000\n- Increase in value due to repairs and improvements (150% of purchase price)\n\nFormula before calculation based on Source 1/Source 2 pattern:\n- New_value = Purchase + Increase\n- Profit = New_value - Total cost spent\n\nCalculations with arithmetic steps shown clearly:\nIncrease in value due to repairs and improvements (150% of $80,000):\n- 1.5 * 80,000 = 120,000\n\nNew_value after increase:\n- New_value = Purchase pr",
+      "error": null
+    }
+  ]
+}

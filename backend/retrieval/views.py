@@ -1,9 +1,9 @@
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
-from django.contrib.auth.models import User
 from django.shortcuts import get_object_or_404
 
+from backend.dev_user import get_or_create_local_user
 from documents.models import Document, DocumentChunk
 from documents.serializers import DocumentSerializer
 from retrieval.document_processor import DocumentProcessor
@@ -16,7 +16,7 @@ class ProcessDocumentAPIView(APIView):
     
     def post(self, request, document_id):
         # TEMP: using first user (auth later)
-        user = User.objects.first()
+        user = get_or_create_local_user()
         
         # Get document
         document = get_object_or_404(Document, id=document_id, user=user)
@@ -62,7 +62,7 @@ class GetChunksAPIView(APIView):
     
     def get(self, request, document_id):
         # TEMP: using first user (auth later)
-        user = User.objects.first()
+        user = get_or_create_local_user()
         
         # Get document
         document = get_object_or_404(Document, id=document_id, user=user)

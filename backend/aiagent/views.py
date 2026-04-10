@@ -1,12 +1,12 @@
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
-from django.contrib.auth.models import User
 from django.conf import settings
 
 from conversations.services import ConversationService, ConversationMemoryService
 from aiagent.gemini import GeminiService
 from aiagent.ollama_service import OllamaService
+from backend.dev_user import get_or_create_local_user
 from documents.models import Document
 from retrieval.hybrid_retrieval import HybridRetrieval
 from retrieval.math_detector import MathQueryDetector
@@ -123,9 +123,7 @@ class ChatAPIView(APIView):
         if not user_message:
             return Response({"error": "Message is required"}, status=status.HTTP_400_BAD_REQUEST)
 
-        user = User.objects.first()
-        if not user:
-            return Response({"error": "No user found. Run createsuperuser."}, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+        user = get_or_create_local_user()
 
         # 2. Conversation
         try:
