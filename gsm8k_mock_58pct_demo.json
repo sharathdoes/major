@@ -1,0 +1,17 @@
+{
+  "demo_only": true,
+  "synthetic": true,
+  "not_real_benchmark": true,
+  "source_file": "/Users/shgd/sharathdoes/Major/test.jsonl",
+  "sample_count": 1319,
+  "attempted": 1319,
+  "retrieval_mode": "hyde",
+  "question_field": null,
+  "answer_field": null,
+  "matched": 765,
+  "accuracy_like": 0.58,
+  "reported_accuracy_percent": 58.0,
+  "model": "demo-placeholder",
+  "notes": "Synthetic demo artifact for education/testing. This file does not contain real benchmark outputs and must not be treated as a genuine evaluation result.",
+  "results": []
+}
